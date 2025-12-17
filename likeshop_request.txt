@@ -1,0 +1,11 @@
+POST /api/user/setWechatInfo HTTP/1.1
+Host: 52.184.86.67
+Content-Type: application/json
+token: 4a511de188fc07c1a641cac3fc2a52ad
+Connection: close
+
+{
+  "nickname": "lekhoideptrai",
+  "avatar": "SSRF",
+  "sex": 1
+}

@@ -1,0 +1,2 @@
+file:///server/.env
+file:///proc/version
