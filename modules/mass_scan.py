@@ -147,7 +147,6 @@ class exploit():
                                         status = "DETECTED"
                                         note = "Blocked"
                                         color_start = "\033[93m" # Yellow
-                                        # Vẫn coi là thành công vì chứng minh được SSRF
                                         is_success = True 
                                     elif "Bad Request" in content_text or "400" in content_text:
                                         status = "WARNING"
